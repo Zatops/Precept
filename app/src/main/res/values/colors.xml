@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="precept_primary">#FF2D6A4F</color>
+    <color name="precept_primary_light">#FF40916C</color>
+    <color name="precept_background">#FFFAFAFA</color>
+    <color name="precept_surface">#FFFFFFFF</color>
+</resources>

@@ -1,0 +1,65 @@
+# Built application files
+*.apk
+*.aab
+*.ap_
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+release/
+
+# Gradle files
+.gradle/
+build/
+.kotlin/
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+*.iws
+*.ipr
+.navigation/
+captures/
+
+# Keystore files (uncomment if using local keystore)
+# *.jks
+# *.keystore
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*~
+
+# Temporary files
+tmp/
+*.tmp
+*.bak
+
+# Precept specific
+output/imagegen/*.html
+app/src/main/java/com/precept/app/ui/record/_recordscreen_b64.txt
+
+# Google Services (uncomment if using Firebase)
+# google-services.json
+
+# Proguard folder
+proguard/
+
+# Log Files
+*.log
+
+# Android Navigation
+.navigation/
